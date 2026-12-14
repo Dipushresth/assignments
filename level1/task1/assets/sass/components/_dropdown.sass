@@ -1,0 +1,14 @@
+.dropdown
+    &-menu
+        +mobile
+            background-color: transparent
+            border: none
+        .navbar-nav &
+            border: none
+    &-toggle
+        &::after
+            display: none
+        &:hover
+            svg
+                path
+                    stroke: $primary-color
