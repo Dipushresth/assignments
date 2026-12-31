@@ -1,16 +1,18 @@
-import { NavLink } from 'react-router-dom'
+import { NavLink } from "react-router-dom";
 
 function Navbar() {
   return (
     <nav>
-      <strong>Weather App</strong>
+      <NavLink to="/" className="logo">
+        <strong>Weather App</strong>
+      </NavLink>
       <div>
         <NavLink to="/">Home</NavLink>
         <NavLink to="/about">About</NavLink>
         <NavLink to="/contact">Contact</NavLink>
       </div>
     </nav>
-  )
+  );
 }
 
-export default Navbar
+export default Navbar;

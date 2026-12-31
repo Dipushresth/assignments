@@ -141,6 +141,9 @@ span {
   margin-bottom: 20px;
 }
 
+.logo {
+  border: none !important;
+}
 @keyframes fade {
   from {
     opacity: 0;
